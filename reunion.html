@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:image" content="./image/ent_icon.png">
+    <meta name="description" content="Dr. Jonathan Blake Residential Orthopedic Surgeon">
+    <title>Doctor's Website | Reunion </title>
+     <link rel="shortcut icon" type="image/x-icon" href="./image/physical_therapy_01.png">
+    <link rel="stylesheet" href="./css/tailwind.css">
+    <link rel="stylesheet" href="./fontawesome-6.5.2/css/all.min.css">
+</head>
+<body class="font-roboto overflow-x-hidden">
+  <div id="navbar-placeholder"></div>
+
+    <!-- ===============Gallery Section Start============== -->
+     <section class="py-10">
+       <div class="container max-w-screen-xl mx-auto px-4">
+         <div class="row items-center">
+             <div class="w-full px-4 sm:px-10 py-4">
+                 <h2 class="text-xl sm:text-2xl md:text-3xl font-days-one  pb-3 text-doctor-primary text-center">Get Together Gallery</h2>
+             </div>
+             <div class="w-full py-6">
+                <div id="reunion-gallery"></div>
+             </div>
+         </div>
+       </div>
+     </section>
+    <!-- ===============Gallery Section End============== -->
+    <div id="footer-placeholder"></div>
+
+
+    <script src="./js/imageGallery.js"></script>
+
+    <script>
+      //parotid & smg gallery
+
+      const parotidImages = [
+        "./image/gettogather/g1.jpg",
+        "./image/gettogather/g2.jpg",
+        "./image/gettogather/g3.jpg",
+        "./image/gettogather/g4.jpg"
+      ];
+
+      const parotidGallery = new ImageGallery({
+          containerId: 'reunion-gallery',
+          images: parotidImages,
+          columns: {
+              mobile: 3,    // screens < 540px
+              tablet: 4,    // screens 640px - 768px
+              desktop: 4    // screens > 768px
+          },
+          aspectRatio: 'square',
+          gap: 4
+      });
+    </script>
+
+    <script src="./js/index.js"></script>
+  <script src="./js/footer.js"></script>
+    <script src="./js/nav.js"></script>
+</body>
+</html>
